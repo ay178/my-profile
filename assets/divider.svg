@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="1000" height="44" role="img" aria-label="Section Divider">
+  <title>Section Divider</title>
+  <defs>
+    <linearGradient id="div_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0716"/>
+      <stop offset="50%" stop-color="#150e2b"/>
+      <stop offset="100%" stop-color="#1d1339"/>
+    </linearGradient>
+    <radialGradient id="div_a1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#7c3aed" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="div_a2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#6d28d9" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="div_a3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.13"/>
+      <stop offset="60%" stop-color="#7e22ce" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#7e22ce" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="div_bk0" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3e8ff" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#c4b5fd" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="div_bk1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ddd6fe" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="div_dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="0.85" fill="#c4b5fd" fill-opacity="0.13"/>
+    </pattern>
+    <filter id="div_textGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.78  0 0 0 0 0.65  0 0 0 0 0.99  0 0 0 0.55 0" result="lavBlur"/>
+      <feMerge>
+        <feMergeNode in="lavBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="div_softGlow" filterUnits="userSpaceOnUse" x="-20" y="-20" width="1040" height="84">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="div_cardClip">
+      <rect x="0" y="0" width="1000" height="44" rx="18"/>
+    </clipPath>
+
+  </defs>
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes auroraA {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(26px, -16px) scale(1.08); }
+    }
+    @keyframes auroraB {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(-24px, 18px) scale(1.07); }
+    }
+    @keyframes auroraC {
+      0%, 100% { transform: translate(0px, 0px) scale(1); }
+      50% { transform: translate(18px, -14px) scale(1.06); }
+    }
+    @keyframes bokehFloat {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-10px) scale(1.06); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.18; transform: scale(0.82); }
+      50% { opacity: 0.95; transform: scale(1.15); }
+    }
+
+  </style>
+  <g clip-path="url(#div_cardClip)">
+    <rect x="0" y="0" width="1000" height="44" fill="url(#div_bg)"/>
+    <rect x="0" y="0" width="1000" height="44" fill="url(#div_dots)"/>
+    <circle cx="180.0" cy="12.3" r="340.0" fill="url(#div_a1)" style="animation:auroraA 18s ease-in-out infinite"/>
+    <circle cx="780.0" cy="10.6" r="320.0" fill="url(#div_a2)" style="animation:auroraB 22s ease-in-out infinite"/>
+    <circle cx="520.0" cy="37.4" r="300.0" fill="url(#div_a3)" style="animation:auroraC 25s ease-in-out infinite"/>
+    <circle cx="54.1" cy="25.8" r="12.3" fill="url(#div_bk0)" opacity="0.16" style="animation:bokehFloat 16.6s ease-in-out -5.9s infinite"/>
+    <circle cx="515.5" cy="21.2" r="17.0" fill="url(#div_bk1)" opacity="0.14" style="animation:bokehFloat 15.6s ease-in-out -5.9s infinite"/>
+    <circle cx="541.8" cy="23.5" r="21.1" fill="url(#div_bk0)" opacity="0.06" style="animation:bokehFloat 12.1s ease-in-out -4.1s infinite"/>
+    <circle cx="903.7" cy="24.6" r="22.8" fill="url(#div_bk1)" opacity="0.08" style="animation:bokehFloat 16.5s ease-in-out -6.2s infinite"/>
+    <g transform="translate(343.7,16.5)" style="animation:twinkle 5.5s ease-in-out -1.5s infinite"><path d="M0,-3.8 Q0,0 3.8,0 Q0,0 0,3.8 Q0,0 -3.8,0 Q0,0 0,-3.8 Z" fill="#f5f0ff" opacity="0.85"/><circle cx="0" cy="0" r="0.9" fill="#ffffff"/></g>
+    <circle cx="815.4" cy="25.2" r="1.4" fill="#d8b4fe" style="animation:twinkle 3.7s ease-in-out -0.2s infinite"/>
+    <circle cx="972.8" cy="25.7" r="1.8" fill="#c4b5fd" style="animation:twinkle 5.8s ease-in-out -0.6s infinite"/>
+    <circle cx="747.6" cy="27.0" r="1.5" fill="#f5f0ff" style="animation:twinkle 3.2s ease-in-out -0.8s infinite"/>
+    <circle cx="357.7" cy="24.3" r="1.7" fill="#d8b4fe" style="animation:twinkle 4.5s ease-in-out -3.6s infinite"/>
+    <g transform="translate(551.4,28.0)" style="animation:twinkle 6.2s ease-in-out -0.5s infinite"><path d="M0,-4.5 Q0,0 4.5,0 Q0,0 0,4.5 Q0,0 -4.5,0 Q0,0 0,-4.5 Z" fill="#c4b5fd" opacity="0.85"/><circle cx="0" cy="0" r="1.1" fill="#ffffff"/></g>
+    <circle cx="793.9" cy="21.8" r="0.9" fill="#f5f0ff" style="animation:twinkle 6.0s ease-in-out -4.8s infinite"/>
+    <circle cx="931.0" cy="24.2" r="1.0" fill="#d8b4fe" style="animation:twinkle 3.4s ease-in-out -1.4s infinite"/>
+<circle cx="34.0" cy="22.0" r="2.40" fill="#e9d5ff" opacity="0.25" style="animation:twinkle 3.4s ease-in-out -0.00s infinite"/><circle cx="54.2" cy="24.6" r="2.33" fill="#c4b5fd" opacity="0.29" style="animation:twinkle 3.4s ease-in-out -0.11s infinite"/><circle cx="74.4" cy="26.9" r="2.15" fill="#c4b5fd" opacity="0.33" style="animation:twinkle 3.4s ease-in-out -0.22s infinite"/><circle cx="94.6" cy="28.6" r="1.89" fill="#c4b5fd" opacity="0.37" style="animation:twinkle 3.4s ease-in-out -0.33s infinite"/><circle cx="114.8" cy="29.4" r="1.62" fill="#c4b5fd" opacity="0.41" style="animation:twinkle 3.4s ease-in-out -0.44s infinite"/><circle cx="135.0" cy="29.3" r="1.41" fill="#e9d5ff" opacity="0.45" style="animation:twinkle 3.4s ease-in-out -0.55s infinite"/><circle cx="155.2" cy="28.2" r="1.31" fill="#c4b5fd" opacity="0.49" style="animation:twinkle 3.4s ease-in-out -0.66s infinite"/><circle cx="175.4" cy="26.4" r="1.33" fill="#c4b5fd" opacity="0.53" style="animation:twinkle 3.4s ease-in-out -0.77s infinite"/><circle cx="195.6" cy="23.9" r="1.49" fill="#c4b5fd" opacity="0.56" style="animation:twinkle 3.4s ease-in-out -0.88s infinite"/><circle cx="215.8" cy="21.3" r="1.73" fill="#c4b5fd" opacity="0.60" style="animation:twinkle 3.4s ease-in-out -0.99s infinite"/><circle cx="236.0" cy="18.7" r="2.01" fill="#e9d5ff" opacity="0.63" style="animation:twinkle 3.4s ease-in-out -1.10s infinite"/><circle cx="256.2" cy="16.5" r="2.24" fill="#c4b5fd" opacity="0.66" style="animation:twinkle 3.4s ease-in-out -1.21s infinite"/><circle cx="276.4" cy="15.1" r="2.38" fill="#c4b5fd" opacity="0.69" style="animation:twinkle 3.4s ease-in-out -1.32s infinite"/><circle cx="296.6" cy="14.5" r="2.39" fill="#c4b5fd" opacity="0.72" style="animation:twinkle 3.4s ease-in-out -1.43s infinite"/><circle cx="316.8" cy="14.9" r="2.26" fill="#c4b5fd" opacity="0.74" style="animation:twinkle 3.4s ease-in-out -1.54s infinite"/><circle cx="337.0" cy="16.2" r="2.04" fill="#e9d5ff" opacity="0.76" style="animation:twinkle 3.4s ease-in-out -1.65s infinite"/><circle cx="357.2" cy="18.3" r="1.77" fill="#c4b5fd" opacity="0.78" style="animation:twinkle 3.4s ease-in-out -1.76s infinite"/><circle cx="377.4" cy="20.8" r="1.52" fill="#c4b5fd" opacity="0.80" style="animation:twinkle 3.4s ease-in-out -1.87s infinite"/><circle cx="397.6" cy="23.5" r="1.35" fill="#c4b5fd" opacity="0.82" style="animation:twinkle 3.4s ease-in-out -1.98s infinite"/><circle cx="417.8" cy="26.0" r="1.30" fill="#c4b5fd" opacity="0.83" style="animation:twinkle 3.4s ease-in-out -2.09s infinite"/><circle cx="438.0" cy="28.0" r="1.39" fill="#e9d5ff" opacity="0.84" style="animation:twinkle 3.4s ease-in-out -2.20s infinite"/><circle cx="458.2" cy="29.2" r="1.59" fill="#c4b5fd" opacity="0.84" style="animation:twinkle 3.4s ease-in-out -2.31s infinite"/><circle cx="478.4" cy="29.5" r="1.85" fill="#c4b5fd" opacity="0.85" style="animation:twinkle 3.4s ease-in-out -2.42s infinite"/><circle cx="498.6" cy="28.8" r="2.12" fill="#c4b5fd" opacity="0.85" style="animation:twinkle 3.4s ease-in-out -2.53s infinite"/><circle cx="518.8" cy="27.3" r="2.31" fill="#c4b5fd" opacity="0.85" style="animation:twinkle 3.4s ease-in-out -2.64s infinite"/><circle cx="539.0" cy="25.1" r="2.40" fill="#e9d5ff" opacity="0.84" style="animation:twinkle 3.4s ease-in-out -2.75s infinite"/><circle cx="559.2" cy="22.5" r="2.35" fill="#c4b5fd" opacity="0.84" style="animation:twinkle 3.4s ease-in-out -2.86s infinite"/><circle cx="579.4" cy="19.8" r="2.18" fill="#c4b5fd" opacity="0.83" style="animation:twinkle 3.4s ease-in-out -2.97s infinite"/><circle cx="599.6" cy="17.4" r="1.93" fill="#c4b5fd" opacity="0.82" style="animation:twinkle 3.4s ease-in-out -0.08s infinite"/><circle cx="619.8" cy="15.6" r="1.65" fill="#c4b5fd" opacity="0.80" style="animation:twinkle 3.4s ease-in-out -0.19s infinite"/><circle cx="640.0" cy="14.6" r="1.43" fill="#e9d5ff" opacity="0.78" style="animation:twinkle 3.4s ease-in-out -0.30s infinite"/><circle cx="660.2" cy="14.6" r="1.31" fill="#c4b5fd" opacity="0.76" style="animation:twinkle 3.4s ease-in-out -0.41s infinite"/><circle cx="680.4" cy="15.5" r="1.32" fill="#c4b5fd" opacity="0.74" style="animation:twinkle 3.4s ease-in-out -0.52s infinite"/><circle cx="700.6" cy="17.2" r="1.46" fill="#c4b5fd" opacity="0.72" style="animation:twinkle 3.4s ease-in-out -0.63s infinite"/><circle cx="720.8" cy="19.6" r="1.70" fill="#c4b5fd" opacity="0.69" style="animation:twinkle 3.4s ease-in-out -0.74s infinite"/><circle cx="741.0" cy="22.3" r="1.97" fill="#e9d5ff" opacity="0.66" style="animation:twinkle 3.4s ease-in-out -0.85s infinite"/><circle cx="761.2" cy="24.9" r="2.21" fill="#c4b5fd" opacity="0.63" style="animation:twinkle 3.4s ease-in-out -0.96s infinite"/><circle cx="781.4" cy="27.1" r="2.37" fill="#c4b5fd" opacity="0.60" style="animation:twinkle 3.4s ease-in-out -1.07s infinite"/><circle cx="801.6" cy="28.7" r="2.39" fill="#c4b5fd" opacity="0.56" style="animation:twinkle 3.4s ease-in-out -1.18s infinite"/><circle cx="821.8" cy="29.5" r="2.29" fill="#c4b5fd" opacity="0.53" style="animation:twinkle 3.4s ease-in-out -1.29s infinite"/><circle cx="842.0" cy="29.2" r="2.07" fill="#e9d5ff" opacity="0.49" style="animation:twinkle 3.4s ease-in-out -1.40s infinite"/><circle cx="862.2" cy="28.1" r="1.81" fill="#c4b5fd" opacity="0.45" style="animation:twinkle 3.4s ease-in-out -1.51s infinite"/><circle cx="882.4" cy="26.2" r="1.55" fill="#c4b5fd" opacity="0.41" style="animation:twinkle 3.4s ease-in-out -1.62s infinite"/><circle cx="902.6" cy="23.7" r="1.37" fill="#c4b5fd" opacity="0.37" style="animation:twinkle 3.4s ease-in-out -1.73s infinite"/><circle cx="922.8" cy="21.0" r="1.30" fill="#c4b5fd" opacity="0.33" style="animation:twinkle 3.4s ease-in-out -1.84s infinite"/><circle cx="943.0" cy="18.5" r="1.37" fill="#e9d5ff" opacity="0.29" style="animation:twinkle 3.4s ease-in-out -1.95s infinite"/><circle cx="963.2" cy="16.4" r="1.56" fill="#c4b5fd" opacity="0.25" style="animation:twinkle 3.4s ease-in-out -2.06s infinite"/>
+    <rect x="0.75" y="0.75" width="998.5" height="42.5" rx="17.5" fill="none" stroke="#d8b4fe" stroke-opacity="0.18" stroke-width="1.2"/>
+  </g>
+</svg>

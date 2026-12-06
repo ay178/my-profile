@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+cache/
+verify_screenshots/
+.env
+WhatsApp Image *.jpeg
