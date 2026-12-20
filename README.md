@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ay178"><img src="https://img.shields.io/badge/GitHub-%40ay178-b794f4?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=160f2d" alt="GitHub @ay178"/></a>
   <a href="https://github.com/ay178?tab=followers"><img src="https://img.shields.io/badge/Followers-0-c084fc?style=for-the-badge&amp;labelColor=160f2d" alt="Followers: 0"/></a>
-  <a href="https://github.com/ay178?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-20-38bdf8?style=for-the-badge&amp;labelColor=160f2d" alt="Public Repos: 20"/></a>
+  <a href="https://github.com/ay178?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-21-38bdf8?style=for-the-badge&amp;labelColor=160f2d" alt="Public Repos: 21"/></a>
   <a href="https://github.com/ay178?tab=stars"><img src="https://img.shields.io/badge/Total%20Stars-3-fbbf24?style=for-the-badge&amp;labelColor=160f2d" alt="Total Stars: 3"/></a>
 </p>
 
